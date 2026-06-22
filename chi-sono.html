@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chi sono · Matteo Ardoino</title>
+  <meta name="description" content="Chi è Matteo Ardoino: studente di 5° anno ITIS Informatica, le sue competenze e passioni." />
+  <meta name="theme-color" content="#08080a" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body data-page="about">
+
+  <div class="bg-aurora" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-grain" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <nav class="nav" id="nav">
+    <a class="nav__brand" href="index.html" data-h>
+      <span class="nav__logo">MA</span>
+      <span class="nav__name">Matteo Ardoino<small>Portfolio · 2026</small></span>
+    </a>
+    <div class="nav__links" id="navLinks">
+      <a href="index.html"     data-n="00" data-h>Home</a>
+      <a href="chi-sono.html"  data-n="01" class="active" data-h>Chi sono</a>
+      <a href="ed-civica.html" data-n="02" data-h>Ed. Civica</a>
+    </div>
+    <a class="nav__cta" href="#contatti" data-h>Contatti</a>
+    <button class="nav__burger" id="burger" aria-label="Menu" data-h>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="14" x2="21" y2="14"/></svg>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html"     data-h><span>00</span> Home</a>
+    <a href="chi-sono.html"  data-h><span>01</span> Chi sono</a>
+    <a href="ed-civica.html" data-h><span>02</span> Ed. Civica</a>
+    <a href="#contatti"      data-h><span>03</span> Contatti</a>
+  </div>
+
+  <main class="about-page">
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow reveal"><span class="idx">01</span> · Chi sono</span>
+        <h1 class="reveal" data-d="1">Lo studente <span class="grad">dietro</span><br />il portfolio.</h1>
+        <p class="lead reveal" data-d="2">Formazione tecnica, mentalità da costruttore e l'idea che la tecnologia conti solo quando è al servizio delle persone.</p>
+      </div>
+    </section>
+
+    <section class="about" style="padding-top:10px">
+      <div class="wrap">
+        <div class="about__grid">
+          <div class="about__bio reveal" id="aboutBio"></div>
+          <div class="reveal" data-d="1">
+            <div class="about__card" id="aboutCard"></div>
+            <div class="about__card about__block" style="margin-top:16px">
+              <div class="block__label">Competenze</div>
+              <div class="skills" id="skills"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contatti">
+    <div class="wrap">
+      <div class="footer__top">
+        <div class="footer__brand reveal">
+          <h3>Parliamone</h3>
+          <p>Per domande sul portfolio o sui progetti, scrivimi pure.</p>
+        </div>
+        <div class="footer__links reveal" data-d="1" id="footerLinks"></div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 · Matteo Ardoino</span>
+        <span>5° anno ITIS · Informatica</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-root" id="modalRoot" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal" role="dialog" aria-modal="true"><div class="modal__inner" id="modalInner"></div></div>
+  </div>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/main.js"></script>
+</body>
+</html>

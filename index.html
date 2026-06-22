@@ -3,44 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Matteo Ardoino · Educazione Civica — Esame di Stato 2026</title>
-  <meta name="description" content="Portfolio di Educazione Civica di Matteo Ardoino, 5° anno ITIS Informatica. Undici argomenti tra diritto, storia, letteratura e tecnologia, uniti da un unico filo conduttore. Esame di Stato 2026." />
+  <title>Matteo Ardoino · Portfolio — Maturità 2026</title>
+  <meta name="description" content="Portfolio digitale di Matteo Ardoino, 5° anno ITIS Informatica. Tutti i progetti del triennio e il percorso di Educazione Civica. Esame di Stato 2026." />
   <meta name="author" content="Matteo Ardoino" />
   <meta name="theme-color" content="#08080a" />
-  <meta property="og:title" content="Matteo Ardoino · Educazione Civica 2026" />
-  <meta property="og:description" content="Un percorso interdisciplinare sulla libertà e le sue prigioni." />
+  <meta property="og:title" content="Matteo Ardoino · Portfolio 2026" />
+  <meta property="og:description" content="Tutti i progetti del triennio e il percorso di Educazione Civica." />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="assets/styles.css" />
 </head>
-<body>
+<body data-page="home">
 
-  <!-- ambient layers -->
   <div class="bg-aurora" aria-hidden="true"></div>
   <div class="bg-grid" aria-hidden="true"></div>
   <div class="bg-grain" aria-hidden="true"></div>
-
-  <!-- custom cursor -->
   <div class="cursor-ring" aria-hidden="true"></div>
   <div class="cursor-dot" aria-hidden="true"></div>
-
-  <!-- scroll progress -->
   <div class="scroll-progress" aria-hidden="true"></div>
 
   <!-- nav -->
   <nav class="nav" id="nav">
-    <a class="nav__brand" href="#home" data-h>
+    <a class="nav__brand" href="index.html" data-h>
       <span class="nav__logo">MA</span>
-      <span class="nav__name">Matteo Ardoino<small>Educazione Civica · 2026</small></span>
+      <span class="nav__name">Matteo Ardoino<small>Portfolio · 2026</small></span>
     </a>
     <div class="nav__links" id="navLinks">
-      <a href="#home"     data-n="00" data-h>Home</a>
-      <a href="#filo"     data-n="01" data-h>Filo</a>
-      <a href="#percorso" data-n="02" data-h>Percorso</a>
-      <a href="#progetti" data-n="03" data-h>Progetti</a>
-      <a href="#profilo"  data-n="04" data-h>Profilo</a>
+      <a href="index.html"     data-n="00" class="active" data-h>Home</a>
+      <a href="chi-sono.html"  data-n="01" data-h>Chi sono</a>
+      <a href="ed-civica.html" data-n="02" data-h>Ed. Civica</a>
     </div>
     <a class="nav__cta" href="#contatti" data-h>Contatti</a>
     <button class="nav__burger" id="burger" aria-label="Menu" data-h>
@@ -48,125 +41,85 @@
     </button>
   </nav>
 
-  <!-- mobile menu -->
   <div class="mobile-menu" id="mobileMenu">
-    <a href="#home"     data-h><span>00</span> Home</a>
-    <a href="#filo"     data-h><span>01</span> Filo</a>
-    <a href="#percorso" data-h><span>02</span> Percorso</a>
-    <a href="#progetti" data-h><span>03</span> Progetti</a>
-    <a href="#profilo"  data-h><span>04</span> Profilo</a>
-    <a href="#contatti" data-h><span>05</span> Contatti</a>
+    <a href="index.html"     data-h><span>00</span> Home</a>
+    <a href="chi-sono.html"  data-h><span>01</span> Chi sono</a>
+    <a href="ed-civica.html" data-h><span>02</span> Ed. Civica</a>
+    <a href="#contatti"      data-h><span>03</span> Contatti</a>
   </div>
 
   <main>
-    <!-- ===================== HERO ===================== -->
+    <!-- HERO -->
     <section class="hero" id="home">
       <div class="wrap hero__inner">
-        <div class="hero__badge">
-          <span class="pulse"></span>
-          Educazione Civica · Esame di Stato 2026
-        </div>
-        <h1>
-          <span>Matteo</span><br />
-          <span class="grad">Ardoino.</span>
-        </h1>
+        <div class="hero__badge"><span class="pulse"></span> Portfolio · Esame di Stato 2026</div>
+        <h1><span>Matteo</span><br /><span class="grad">Ardoino.</span></h1>
         <p class="hero__sub">
-          «Ogni epoca costruisce le proprie <span class="kw">prigioni</span>.
-          Studiare significa imparare a riconoscerle — e a spezzarle.»
+          Studente di <span class="kw">Informatica</span>, costruttore di idee.
+          Questo è il mio percorso, dalla terza alla quinta.
         </p>
         <p class="hero__desc">
-          Il mio percorso di Educazione Civica del quinto anno: undici argomenti tra
-          diritto, storia, letteratura e tecnologia, tenuti insieme da un unico filo conduttore.
+          Un portfolio che raccoglie tutti i progetti del triennio e il percorso di
+          Educazione Civica — dove diritto, storia, letteratura e tecnologia si incontrano.
         </p>
         <div class="hero__cta">
-          <a class="btn btn--primary" href="#percorso" data-h>Esplora il percorso →</a>
-          <a class="btn btn--ghost" href="#filo" data-h>Il filo conduttore</a>
+          <a class="btn btn--primary" href="ed-civica.html" data-h>Vedi tutti i progetti →</a>
+          <a class="btn btn--ghost" href="chi-sono.html" data-h>Chi sono</a>
         </div>
-
-        <!-- stats -->
         <div class="stats reveal" id="stats"></div>
       </div>
-      <div class="hero__scroll" aria-hidden="true">
-        <div class="mouse"></div>
-        Scorri
+      <div class="hero__scroll" aria-hidden="true"><div class="mouse"></div> Scorri</div>
+    </section>
+
+    <!-- PORTFOLIO GALLERY -->
+    <section class="programma home-gallery" id="portfolio">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="idx">01</span> · Il portfolio</span>
+          <h2>Tutti i <em>progetti</em>, dalla 3ª alla 5ª.</h2>
+          <p>Ogni progetto del triennio, diviso per anno e materia. Clicca una scheda per aprire l'approfondimento completo.</p>
+        </div>
+        <div id="gallery"></div>
       </div>
     </section>
 
-    <!-- ===================== FILO ===================== -->
-    <section class="filo" id="filo">
+    <!-- CTA -->
+    <section class="programma" style="padding-top:10px">
       <div class="wrap">
-        <div class="section-head reveal">
-          <span class="eyebrow"><span class="idx">01</span> · Filo conduttore</span>
-          <h2>Un solo <em>filo</em> attraversa tutto.</h2>
-          <p>La commissione apprezza un percorso coerente: ecco l'idea che lega ogni argomento, dalla prima all'ultima tappa.</p>
-        </div>
-        <div class="filo__card reveal" id="filoCard"></div>
-      </div>
-    </section>
-
-    <!-- ===================== PERCORSO ===================== -->
-    <section class="programma" id="percorso">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <span class="eyebrow"><span class="idx">02</span> · Il programma</span>
-          <h2>Gli <em>argomenti</em>, periodo per periodo.</h2>
-          <p>Undici temi divisi tra Primo e Secondo Periodo Didattico. Clicca una scheda per aprire l'approfondimento completo, con punti chiave, collegamenti e spunto per l'orale.</p>
-        </div>
-        <div class="filters reveal" id="filters"></div>
-        <div id="periods"></div>
-      </div>
-    </section>
-
-    <!-- ===================== PROJECT WORK ===================== -->
-    <section class="showcase" id="progetti">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <span class="eyebrow"><span class="idx">03</span> · Project work</span>
-          <h2>Quando l'idea diventa <em>codice</em>.</h2>
-          <p>I due progetti a indirizzo informatico del percorso: dall'analisi del problema alla soluzione tecnica, con la sicurezza dei dati al centro.</p>
-        </div>
-        <div class="showcase__grid" id="showcase"></div>
-      </div>
-    </section>
-
-    <!-- ===================== PROFILO ===================== -->
-    <section class="about" id="profilo">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <span class="eyebrow"><span class="idx">04</span> · Chi sono</span>
-          <h2>Lo <em>studente</em> dietro il percorso.</h2>
-        </div>
-        <div class="about__grid">
-          <div class="about__bio reveal" id="aboutBio"></div>
-          <div class="about__card reveal" data-d="1" id="aboutCard"></div>
+        <div class="section-head reveal"><span class="eyebrow"><span class="idx">02</span> · Esplora</span></div>
+        <div class="cta-cards reveal">
+          <a class="cta-card" href="chi-sono.html" data-h>
+            <div class="ct"><h4>👤 Chi sono</h4><p>La mia formazione, le competenze e cosa mi appassiona.</p></div>
+            <span class="arrow">→</span>
+          </a>
+          <a class="cta-card" href="ed-civica.html" data-h>
+            <div class="ct"><h4>🏛️ Educazione Civica</h4><p>Il percorso completo con il filo conduttore e i collegamenti.</p></div>
+            <span class="arrow">→</span>
+          </a>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ===================== FOOTER ===================== -->
   <footer class="footer" id="contatti">
     <div class="wrap">
       <div class="footer__top">
         <div class="footer__brand reveal">
           <h3>Matteo Ardoino</h3>
-          <p>Portfolio di Educazione Civica · realizzato per l'Esame di Stato 2026. Un percorso su libertà, diritti e tecnologia.</p>
+          <p>Portfolio digitale · realizzato per l'Esame di Stato 2026.</p>
         </div>
         <div class="footer__links reveal" data-d="1" id="footerLinks"></div>
       </div>
       <div class="footer__bottom">
         <span>© 2026 · Matteo Ardoino</span>
-        <span id="footerThread">Le soglie della libertà</span>
+        <span>5° anno ITIS · Informatica</span>
       </div>
     </div>
   </footer>
 
-  <!-- modal -->
   <div class="modal-root" id="modalRoot" aria-hidden="true">
     <div class="modal-backdrop" id="modalBackdrop"></div>
-    <div class="modal" role="dialog" aria-modal="true">
-      <div class="modal__inner" id="modalInner"></div>
-    </div>
+    <div class="modal" role="dialog" aria-modal="true"><div class="modal__inner" id="modalInner"></div></div>
   </div>
 
   <script src="assets/data.js"></script>

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Educazione Civica · Matteo Ardoino</title>
+  <meta name="description" content="Il percorso completo di Educazione Civica di Matteo Ardoino: tutti i progetti dalla terza alla quinta, per ogni materia, uniti da un filo conduttore." />
+  <meta name="theme-color" content="#08080a" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body data-page="edcivica">
+
+  <div class="bg-aurora" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-grain" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <nav class="nav" id="nav">
+    <a class="nav__brand" href="index.html" data-h>
+      <span class="nav__logo">MA</span>
+      <span class="nav__name">Matteo Ardoino<small>Portfolio · 2026</small></span>
+    </a>
+    <div class="nav__links" id="navLinks">
+      <a href="index.html"     data-n="00" data-h>Home</a>
+      <a href="chi-sono.html"  data-n="01" data-h>Chi sono</a>
+      <a href="ed-civica.html" data-n="02" class="active" data-h>Ed. Civica</a>
+    </div>
+    <a class="nav__cta" href="#contatti" data-h>Contatti</a>
+    <button class="nav__burger" id="burger" aria-label="Menu" data-h>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="14" x2="21" y2="14"/></svg>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html"     data-h><span>00</span> Home</a>
+    <a href="chi-sono.html"  data-h><span>01</span> Chi sono</a>
+    <a href="ed-civica.html" data-h><span>02</span> Ed. Civica</a>
+    <a href="#contatti"      data-h><span>03</span> Contatti</a>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow reveal"><span class="idx">02</span> · Educazione Civica · 3ª — 5ª</span>
+        <h1 class="reveal" data-d="1">Educazione <span class="grad">Civica.</span></h1>
+        <p class="lead reveal" data-d="2">Tutti i progetti dalla terza alla quinta, per ogni materia, tenuti insieme da un unico filo conduttore. Clicca una scheda per l'approfondimento, con punti chiave, collegamenti e spunto per l'orale.</p>
+      </div>
+    </section>
+
+    <!-- FILO -->
+    <section class="filo" style="padding-top:20px" id="filo">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="idx">★</span> · Filo conduttore</span>
+          <h2>Un solo <em>filo</em> attraversa tutto.</h2>
+          <p>La commissione apprezza un percorso coerente: ecco l'idea che lega ogni argomento.</p>
+        </div>
+        <div class="filo__card reveal" id="filoCard"></div>
+      </div>
+    </section>
+
+    <!-- PROGETTI -->
+    <section class="programma" id="percorso">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="idx">§</span> · I progetti</span>
+          <h2>Anno per <em>anno</em>, materia per materia.</h2>
+        </div>
+        <div class="filters reveal" id="filters"></div>
+        <div id="years"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contatti">
+    <div class="wrap">
+      <div class="footer__top">
+        <div class="footer__brand reveal">
+          <h3>Matteo Ardoino</h3>
+          <p>Percorso di Educazione Civica · Esame di Stato 2026. «Le soglie della libertà».</p>
+        </div>
+        <div class="footer__links reveal" data-d="1" id="footerLinks"></div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 · Matteo Ardoino</span>
+        <span id="footerThread">Le soglie della libertà</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-root" id="modalRoot" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal" role="dialog" aria-modal="true"><div class="modal__inner" id="modalInner"></div></div>
+  </div>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/main.js"></script>
+</body>
+</html>

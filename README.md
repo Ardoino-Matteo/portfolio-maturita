@@ -21,18 +21,23 @@ uniti da un unico filo conduttore: **«Le soglie della libertà»**.
 
 ## 📁 Struttura
 
+Sito a **3 pagine**: Home, Chi sono, Ed. Civica.
+
 ```
 portfolio-ed-civica/
-├── index.html          # pagina (struttura)
+├── index.html          # 00 · Home (portfolio + tutti i progetti)
+├── chi-sono.html       # 01 · Chi sono
+├── ed-civica.html      # 02 · Educazione Civica (filo conduttore + filtri)
 ├── .nojekyll           # serve a GitHub Pages
 └── assets/
     ├── styles.css      # tutto lo stile
-    ├── data.js         # ⬅️ TUTTI I CONTENUTI (modifica qui i testi)
+    ├── data.js         # ⬅️ TUTTI I CONTENUTI (progetti, bio, filo)
     ├── main.js         # rendering + interazioni
     └── favicon.svg
 ```
 
-> Per cambiare un testo, modifica **`assets/data.js`**: è l'unico file dei contenuti.
+> Per cambiare un testo o aggiungere un progetto, modifica **`assets/data.js`**:
+> è l'unico file dei contenuti. Ogni progetto ha un campo `year` (3, 4 o 5).
 
 ## 👀 Anteprima in locale
 

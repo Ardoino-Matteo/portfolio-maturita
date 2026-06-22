@@ -364,6 +364,39 @@ section { position: relative; z-index: 2; }
 .mobile-menu a { font-size: 30px; font-weight: 700; color: var(--white); letter-spacing: -1px; padding: 10px 0; display: flex; align-items: center; gap: 14px; }
 .mobile-menu a span { font-family: var(--mono); font-size: 13px; color: var(--accent2); }
 
+/* ---------- inner page header ---------- */
+.page-hero { padding: 150px 0 24px; position: relative; }
+.page-hero h1 { font-size: clamp(40px,7vw,78px); font-weight: 800; letter-spacing: -2.5px; line-height: .98; color: var(--white); }
+.page-hero h1 .grad { background: linear-gradient(110deg,var(--white) 18%,var(--accent) 52%,var(--accent2) 88%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.page-hero .lead { margin-top: 22px; max-width: 640px; font-size: 17px; color: var(--gray2); line-height: 1.8; }
+
+/* ---------- year group bar colors ---------- */
+.period__bar.y3 { background: linear-gradient(#818cf8,#6366f1); }
+.period__bar.y4 { background: linear-gradient(#34d399,#10b981); }
+.period__bar.y5 { background: linear-gradient(#f472b6,#db2777); }
+
+/* ---------- skills (chi sono) ---------- */
+.skills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.skill { font-family: var(--mono); font-size: 12px; padding: 7px 13px; border-radius: 9px; color: var(--gray1);
+  background: var(--bg3); border: 1px solid var(--border); }
+.about__bio .placeholder { color: var(--gray3); font-style: italic; font-size: 15px; }
+.about__block { margin-top: 30px; }
+.about__block .block__label { margin-bottom: 16px; }
+
+/* ---------- home: gallery + cta cards ---------- */
+.home-gallery { padding: 20px 0 30px; }
+.cta-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 8px; }
+.cta-card { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 26px; border-radius: 16px;
+  background: linear-gradient(160deg, rgba(99,102,241,.07), rgba(20,20,26,.5)); border: 1px solid var(--border);
+  transition: transform .25s var(--ease), border-color .25s; cursor: none; }
+.cta-card:hover { transform: translateY(-3px); border-color: var(--border3); }
+.cta-card .ct h4 { font-size: 18px; color: var(--white); font-weight: 600; margin-bottom: 5px; }
+.cta-card .ct p { font-size: 13px; color: var(--gray3); }
+.cta-card .arrow { font-size: 22px; color: var(--accent2); transition: transform .25s var(--ease); flex-shrink: 0; }
+.cta-card:hover .arrow { transform: translateX(4px); }
+@media (max-width: 600px) { .cta-cards { grid-template-columns: 1fr; } }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .12s !important; }
   .reveal { opacity: 1; transform: none; }
