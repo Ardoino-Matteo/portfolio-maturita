@@ -1,10 +1,7 @@
 # Portfolio · Educazione Civica — Matteo Ardoino
 
-Portfolio digitale di **Educazione Civica** realizzato per l'**Esame di Stato 2026**
-(5° anno ITIS, indirizzo Informatica).
-
-Un percorso interdisciplinare di 11 argomenti — diritto, storia, letteratura e tecnologia —
-uniti da un unico filo conduttore: **«Le soglie della libertà»**.
+Portfolio digitale di **Matteo Ardoino** (5° anno ITIS, indirizzo Informatica) — Esame di Stato 2026.
+Raccoglie tutti i progetti del triennio e il percorso di Educazione Civica.
 
 🔗 **Sito online:** _(GitHub Pages — vedi sotto)_
 
@@ -13,11 +10,10 @@ uniti da un unico filo conduttore: **«Le soglie della libertà»**.
 ## ✨ Caratteristiche
 
 - Sito **statico**, senza build né dipendenze: solo HTML, CSS e JavaScript.
-- Design dark, cinematografico e responsive (desktop + mobile).
-- **Filo conduttore** interdisciplinare in evidenza.
-- 11 argomenti con scheda di approfondimento: testo, **punti chiave**, **collegamenti** e **spunto per l'orale**.
-- Due **project work** informatici con dettaglio tecnico.
-- Contenuti verificati (leggi, date, fonti).
+- Design dark e responsive (desktop + mobile).
+- **16 progetti** dalla 3ª alla 5ª, divisi per anno e per materia, con filtri.
+- Ogni progetto ha una scheda di approfondimento con descrizione e **punti chiave**.
+- 3 pagine: Home, Chi sono, Ed. Civica.
 
 ## 📁 Struttura
 
@@ -27,11 +23,11 @@ Sito a **3 pagine**: Home, Chi sono, Ed. Civica.
 portfolio-ed-civica/
 ├── index.html          # 00 · Home (portfolio + tutti i progetti)
 ├── chi-sono.html       # 01 · Chi sono
-├── ed-civica.html      # 02 · Educazione Civica (filo conduttore + filtri)
+├── ed-civica.html      # 02 · Educazione Civica (progetti + filtri)
 ├── .nojekyll           # serve a GitHub Pages
 └── assets/
     ├── styles.css      # tutto lo stile
-    ├── data.js         # ⬅️ TUTTI I CONTENUTI (progetti, bio, filo)
+    ├── data.js         # ⬅️ TUTTI I CONTENUTI (progetti, bio)
     ├── main.js         # rendering + interazioni
     └── favicon.svg
 ```

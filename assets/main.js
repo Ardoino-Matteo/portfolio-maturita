@@ -63,7 +63,6 @@
           ${langPill(t.lingua)}
         </div>
         <h4>${esc(t.titolo)}</h4>
-        <div class="card__sub">${esc(t.sottotitolo)}</div>
         <p class="card__summary">${esc(t.sommario)}</p>
         <div class="card__foot">
           <div class="tags">${tags}</div>
@@ -119,20 +118,6 @@
     }));
   }
 
-  /* ---------- FILO ---------- */
-  function renderFilo() {
-    const host = $('#filoCard'); if (!host || !D.filo) return;
-    const steps = D.filo.percorso.map((p, i) => {
-      const txt = p.replace(/^\s*\d+\.\s*/, '');
-      return `<div class="filo__step" data-n="${i + 1}"><p>${esc(txt)}</p></div>`;
-    }).join('');
-    host.innerHTML = `
-      <div class="filo__tag">Filo conduttore</div>
-      <div class="filo__title">${esc(D.filo.titoloFilo)}</div>
-      <p class="filo__tesi">${esc(D.filo.tesi)}</p>
-      <div class="filo__steps">${steps}</div>`;
-  }
-
   /* ---------- ABOUT (chi sono) ---------- */
   function renderAbout() {
     const p = D.profile;
@@ -149,28 +134,12 @@
     if (sk && p.competenze) sk.innerHTML = p.competenze.map(s => `<span class="skill">${esc(s)}</span>`).join('');
   }
 
-  /* ---------- FOOTER ---------- */
-  function renderFooter() {
-    const host = $('#footerLinks'); if (!host) return;
-    const p = D.profile;
-    const third = PAGE === 'home'
-      ? `<a href="ed-civica.html" data-h><span class="ico">↗</span> Vai ai progetti</a>`
-      : `<a href="index.html" data-h><span class="ico">↗</span> Torna alla home</a>`;
-    host.innerHTML = `
-      <a href="mailto:${p.email}" data-h><span class="ico">✉</span> ${esc(p.email)}</a>
-      <a href="${p.github}" target="_blank" rel="noopener" data-h><span class="ico">⌥</span> GitHub</a>
-      ${third}`;
-    const th = $('#footerThread');
-    if (th && D.filo) th.textContent = D.filo.titoloFilo.split(':')[0];
-  }
-
   /* ---------- MODAL ---------- */
   const root = $('#modalRoot');
   function openModal(id) {
     const t = D.topics.find(x => x.id === id); if (!t) return;
-    const body = t.corpo.map(p => `<p>${esc(p)}</p>`).join('');
-    const punti = t.puntiChiave.map(k => `<li>${esc(k)}</li>`).join('');
-    const coll = t.collegamenti.map(c => `<div class="li">${esc(c)}</div>`).join('');
+    const body = (t.corpo || []).map(p => `<p>${esc(p)}</p>`).join('');
+    const punti = (t.puntiChiave || []).map(k => `<li>${esc(k)}</li>`).join('');
     const tags = t.discipline.map(tag).join('') + langPill(t.lingua);
     const y = YEAR[t.year] || YEAR[5];
     let tech = '';
@@ -185,13 +154,10 @@
       <button class="modal__close" id="modalClose" aria-label="Chiudi" data-h>✕</button>
       <div class="modal__eyebrow"><span style="color:${y.color}">${y.label}</span> · <span style="color:var(--accent2)">${tipoIco(t.tipo)} ${esc(t.tipo)}</span>${periodo}</div>
       <h3>${esc(t.titolo)}</h3>
-      <div class="modal__sub">${esc(t.sottotitolo)}</div>
       <div class="modal__tags">${tags}</div>
       <div class="modal__body">${body}</div>
       <div class="block"><div class="block__label">Punti chiave</div><ul class="keylist">${punti}</ul></div>
-      <div class="block"><div class="block__label">Collegamenti interdisciplinari</div><div class="linklist">${coll}</div></div>
-      ${tech}
-      <div class="spunto"><div class="lab">★ Spunto per l'orale</div><p>${esc(t.spuntoOrale)}</p></div>`;
+      ${tech}`;
     $('#modalClose').addEventListener('click', closeModal);
     root.classList.add('open'); root.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden'; $('.modal').scrollTop = 0;
@@ -286,7 +252,7 @@
   }
 
   /* ---------- BOOT ---------- */
-  renderFooter(); initCursor(); initScroll(); initMobile(); initMagnetic();
+  initCursor(); initScroll(); initMobile(); initMagnetic();
 
   if (PAGE === 'home') {
     renderStats();
@@ -299,7 +265,6 @@
   } else if (PAGE === 'about') {
     renderAbout();
   } else if (PAGE === 'edcivica') {
-    renderFilo();
     renderFilters();
     renderYears('#years', () => true);
   }

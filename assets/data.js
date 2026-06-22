@@ -1,66 +1,174 @@
 window.PORTFOLIO = {
   "profile": {
     "nome": "Matteo Ardoino",
-    "ruolo": "Studente · 5° anno ITIS — indirizzo Informatica",
-    "anno": "Esame di Stato 2026",
     "bio": [
-      "Mi chiamo Matteo Ardoino e sto concludendo il quinto anno di un Istituto Tecnico ad indirizzo Informatica. In questi cinque anni ho trasformato la curiosità per i computer in competenze concrete: programmazione, basi di dati, reti e sistemi.",
-      "Quello che mi appassiona di più è costruire: prendere un'idea o un problema reale e trasformarlo in un'applicazione, un sito o uno strumento che funziona davvero. Mi piace curare tanto la logica dietro le quinte quanto l'aspetto e l'esperienza di ciò che si vede.",
-      "Questo portfolio raccoglie il percorso che ho costruito dalla terza alla quinta: progetti di diverse materie, legati dal filo dell'Educazione Civica, perché credo che la tecnologia abbia senso solo quando è al servizio delle persone.",
-      "[Aggiungi qui due righe personali: la tua città, i tuoi hobby, cosa vorresti fare dopo il diploma.]"
+      "Mi chiamo Matteo Ardoino, sono nato a Torino il 13 dicembre 2007.",
+      "Frequento il quinto anno dell'Istituto Tecnico, indirizzo Informatica. In questi anni ho studiato programmazione, reti e sistemi, e ho imparato a sviluppare siti e applicazioni.",
+      "Questo portfolio raccoglie i progetti che ho realizzato durante il mio percorso scolastico, dalla terza alla quinta."
     ],
     "competenze": [
+      "HTML / CSS",
+      "JavaScript",
       "Python",
-      "Sviluppo Web (HTML/CSS/JS)",
-      "Django",
-      "Basi di dati (SQL, modello E/R)",
-      "Reti e Sistemi",
-      "Sicurezza informatica"
+      "C",
+      "SQL / Database",
+      "Reti e Sistemi"
     ],
     "fatti": [
       {
-        "ico": "🎓",
-        "k": "Indirizzo",
-        "v": "Informatica (ITIS)"
-      },
-      {
-        "ico": "📅",
-        "k": "Classe",
-        "v": "5° anno"
-      },
-      {
-        "ico": "🏛️",
-        "k": "Esame",
-        "v": "Maturità 2026"
+        "ico": "🏫",
+        "k": "Scuola",
+        "v": "Istituto Edoardo Agnelli"
       },
       {
         "ico": "💻",
-        "k": "Passione",
-        "v": "Sviluppo software & AI"
+        "k": "Indirizzo",
+        "v": "Informatica"
+      },
+      {
+        "ico": "📍",
+        "k": "Città",
+        "v": "Torino"
+      },
+      {
+        "ico": "📅",
+        "k": "Anno scolastico",
+        "v": "2025 / 2026"
       }
-    ],
-    "email": "matteo.ardoinoo@gmail.com",
-    "github": "https://github.com/Ardoino-Matteo"
-  },
-  "filo": {
-    "titoloFilo": "Le soglie della libertà: chi traccia il confine tra l'umano e il suo annullamento",
-    "tesi": "Ogni epoca costruisce le proprie prigioni — fisiche, giuridiche, ideologiche o digitali — e la libertà non è mai un dato di natura ma una conquista che si gioca sulla soglia tra il riconoscimento e l'annullamento della persona. Il filo conduttore mostra come la dignità umana venga continuamente minacciata da poteri che vogliono classificare, escludere o controllare gli individui, e come la risposta sia sempre un duplice movimento: la denuncia (la testimonianza, la parola, l'arte) e la costruzione di argini (le costituzioni, i diritti, le regole etiche e tecniche). Anche lo strumento più potente di liberazione — Internet, l'intelligenza artificiale — porta in sé l'ambivalenza tra emancipazione e nuova gabbia, riproponendo la stessa domanda: chi decide dove finisce la libertà e dove comincia il dominio sull'altro?",
-    "percorso": [
-      "1. PARTENZA — La soglia simbolica: 'La Prigione Domestica' come metafora-chiave del percorso. La casa, luogo di rifugio, diventa cella: introduce il tema della prigionia invisibile, dove diritto (la tutela della persona dentro le mura private), Italiano (la rappresentazione letteraria dello spazio chiuso) e Informatica (la 'casa' digitale, dispositivi che sorvegliano) si intrecciano nel dissolvere il confine tra protezione e cattura.",
-      "2. LA PRIGIONE TOTALE E LA 'ZONA GRIGIA' — Dal confino domestico al Lager: Primo Levi mostra l'annullamento estremo dell'uomo (Italiano), dove Storia (Shoah) e Filosofia (la vergogna del sopravvissuto, la responsabilità morale nella zona grigia) ci consegnano la domanda etica radicale su cosa resta dell'umano quando ogni libertà è soppressa.",
-      "3. IL POTERE CHE CLASSIFICA L'UMANO — Aktion T4 e progetto Lebensborn: il nazismo non solo imprigiona ma decide chi è 'degno di vivere' e chi deve nascere (Storia), sollevando il nodo filosofico del valore della vita (Filosofia) e quello giuridico del bios contro il diritto, l'esatto rovescio della dignità che sarà poi sancita dalle Costituzioni.",
-      "4. L'ARGINE GIURIDICO ALLA BARBARIE — La Costituzione e i principi fondamentali (artt. 1-12): la risposta storica all'annullamento dell'uomo è la fondazione di diritti inviolabili (Diritto). Nata dalla Resistenza (Storia), la Carta costruisce gli argini — uguaglianza, dignità, ripudio della guerra — che riportano la persona al centro contro ogni potere che vorrebbe classificarla.",
-      "5. LA LIBERAZIONE COME MOVIMENTO COLLETTIVO — Il '68: dalla difesa giuridica della libertà alla sua rivendicazione attiva. La contestazione (Storia) è il rovesciamento delle gabbie autoritarie e culturali, nutrita di nuove filosofie (Filosofia) e di una letteratura della rottura (Italiano): la libertà non si riceve, si conquista.",
-      "6. LA PAROLA CONTRO IL POTERE OGGI — Roberto Saviano e 'L'amore mio non muore': la testimonianza come arma civile contro le mafie (Italiano), erede della testimonianza di Levi. Diritto (legalità, Stato di diritto) e Storia (le mafie nell'Italia repubblicana) mostrano che la libertà va ancora difesa con la parola, al prezzo della propria.",
-      "7. LE NUOVE GABBIE E LE NUOVE LIBERTÀ DIGITALI — Internet e Intelligenza Artificiale: lo strumento massimo di emancipazione è anche sorveglianza, manipolazione e dipendenza. Tra problemi etici e sociali della Rete, pericoli online e uso consapevole (Inglese, Informatica, Diritto) e i due volti dell'IA (Inglese, Filosofia), si ripropone la soglia tra libertà e dominio: la 'prigione domestica' del punto 1 ritorna in forma digitale.",
-      "8. APPRODO — Costruire argini, non solo denunciare: il progetto '1522', piattaforma sicura per segnalazioni civiche (Informatica, Sistemi e Reti, Diritto), è la sintesi operativa del percorso: usare la tecnologia per proteggere la persona e dare voce a chi è imprigionato nel silenzio. La dimensione ambientale (water and soil pollution, Inglese e Scienze) allarga infine la libertà alla responsabilità verso il pianeta: la 'casa comune' da non trasformare in prigione per le generazioni future."
     ]
   },
   "topics": [
     {
+      "id": "codice-fiscale",
+      "year": 3,
+      "titolo": "Codice Fiscale",
+      "discipline": [
+        "Informatica"
+      ],
+      "lingua": "IT",
+      "tipo": "Progetto",
+      "sommario": "Un programma in linguaggio C che genera automaticamente il codice fiscale a partire dai dati anagrafici, applicando le regole di codifica e il carattere di controllo.",
+      "corpo": [
+        "Il progetto, sviluppato in linguaggio C, calcola il codice fiscale italiano partendo dai dati anagrafici della persona: cognome, nome, data e luogo di nascita e sesso. Il programma applica le regole ufficiali di codifica e genera il carattere di controllo finale, che permette di verificare la correttezza del codice.",
+        "Oltre all'aspetto tecnico, il lavoro collega l'informatica alla cittadinanza: il codice fiscale è infatti il principale strumento di identificazione del cittadino nei rapporti con la Pubblica Amministrazione."
+      ],
+      "puntiChiave": [
+        "Sviluppo in linguaggio C: strutture base, stringhe e input utente",
+        "Regole di codifica del codice fiscale italiano",
+        "Generazione del carattere di controllo finale",
+        "Il codice fiscale come strumento di identificazione del cittadino"
+      ],
+      "techDetail": {
+        "stack": [
+          "Linguaggio C"
+        ],
+        "funzionalita": [
+          "Calcolo del codice fiscale dai dati anagrafici",
+          "Generazione e verifica del carattere di controllo"
+        ],
+        "nota": "Un programma che traduce una regola amministrativa in codice."
+      }
+    },
+    {
+      "id": "ndrangheta",
+      "year": 3,
+      "titolo": "'Ndrangheta",
+      "discipline": [
+        "Storia"
+      ],
+      "lingua": "IT",
+      "tipo": "Tema",
+      "sommario": "Un approfondimento storico e sociale sulla 'Ndrangheta, dalle sue origini in Calabria fino alla sua espansione a livello internazionale.",
+      "corpo": [
+        "Il progetto ripercorre la storia della 'Ndrangheta, una delle organizzazioni criminali più potenti al mondo: dalle origini nella Calabria dell'Ottocento fino alla sua espansione economica e internazionale, fondata sui legami familiari e sul controllo del territorio.",
+        "L'analisi si concentra sulla struttura dell'organizzazione e sul suo impatto economico e sociale, per capire perché le mafie rappresentino una minaccia non solo criminale ma anche civile e democratica."
+      ],
+      "puntiChiave": [
+        "Origini storiche della 'Ndrangheta in Calabria",
+        "Struttura e organizzazione criminale basata sui legami familiari",
+        "Espansione economica e internazionale",
+        "Impatto sociale delle mafie e minaccia per la democrazia"
+      ]
+    },
+    {
+      "id": "mattanza",
+      "year": 3,
+      "titolo": "La Mattanza",
+      "discipline": [
+        "Storia"
+      ],
+      "lingua": "IT",
+      "tipo": "Tema",
+      "sommario": "Un progetto dedicato alle stragi mafiose e alla violenza della criminalità organizzata negli anni più duri della lotta alla mafia.",
+      "corpo": [
+        "Con il termine 'mattanza' si indica la stagione delle stragi mafiose che hanno insanguinato l'Italia, soprattutto in Sicilia, negli anni più critici dello scontro con lo Stato. Il progetto ricostruisce questi eventi e la violenza usata dalla criminalità organizzata per affermare il proprio potere.",
+        "Accanto alle stragi, il lavoro ricorda le figure simbolo della lotta alla mafia e riflette sull'impatto sociale e politico di quegli anni, perché la memoria di chi si è opposto alle mafie è parte della nostra educazione civica."
+      ],
+      "puntiChiave": [
+        "Le stragi mafiose in Italia",
+        "Le figure simbolo della lotta alla mafia",
+        "La violenza come strumento di potere della criminalità organizzata",
+        "Impatto sociale e politico e dovere di memoria"
+      ]
+    },
+    {
+      "id": "quiz-patente",
+      "year": 4,
+      "titolo": "Quiz della Patente",
+      "discipline": [
+        "Informatica"
+      ],
+      "lingua": "IT",
+      "tipo": "Progetto",
+      "sommario": "Un simulatore del quiz della patente sviluppato in Python con Tkinter, per esercitarsi in modo realistico e interattivo.",
+      "corpo": [
+        "Il progetto è un'applicazione sviluppata in Python con la libreria grafica Tkinter che riproduce la prova teorica dell'esame di guida: domande vero/falso, gestione del punteggio e simulazione realistica del quiz.",
+        "Oltre alle competenze di programmazione, il lavoro ha un valore civico: l'educazione stradale è una forma di responsabilità verso sé stessi e verso gli altri."
+      ],
+      "puntiChiave": [
+        "Interfacce grafiche con Tkinter (Python)",
+        "Gestione delle domande e del punteggio",
+        "Simulazione realistica del quiz patente",
+        "Educazione stradale e responsabilità civica"
+      ],
+      "techDetail": {
+        "stack": [
+          "Python",
+          "Tkinter"
+        ],
+        "funzionalita": [
+          "Domande vero/falso",
+          "Gestione del punteggio",
+          "Simulazione dell'esame teorico"
+        ],
+        "nota": "Un'applicazione desktop che riproduce le regole dell'esame di teoria."
+      }
+    },
+    {
+      "id": "presbiterianesimo",
+      "year": 4,
+      "titolo": "Presbiterianesimo",
+      "discipline": [
+        "Italiano",
+        "Storia"
+      ],
+      "lingua": "IT",
+      "tipo": "Tema",
+      "sommario": "Un'analisi del Presbiterianesimo, delle sue origini nella Riforma protestante e del suo impatto religioso e culturale.",
+      "corpo": [
+        "Il progetto approfondisce il Presbiterianesimo, una corrente del Cristianesimo nata dalla Riforma protestante del Cinquecento e legata al pensiero di Giovanni Calvino. Se ne studiano i principi fondamentali e il modello di organizzazione della comunità religiosa.",
+        "Il lavoro analizza poi la diffusione e l'influenza storica e culturale di questa confessione, collegando il tema religioso a quello della libertà di culto."
+      ],
+      "puntiChiave": [
+        "La Riforma protestante del Cinquecento",
+        "I principi del Presbiterianesimo e il pensiero di Calvino",
+        "Diffusione e influenza storica e culturale",
+        "Collegamento con la libertà religiosa"
+      ]
+    },
+    {
       "id": "pw-prigione-domestica",
       "titolo": "La Prigione Domestica",
-      "sottotitolo": "Quando la casa diventa il luogo meno sicuro",
       "periodo": "Primo Periodo Didattico",
       "discipline": [
         "Diritto",
@@ -83,13 +191,6 @@ window.PORTFOLIO = {
         "Dati ISTAT sul 1522: forte aumento di chiamate e richieste di aiuto, indice di emersione del sommerso",
         "Project work: app di segnalazione discreta con geolocalizzazione d'emergenza, cifratura e raccolta sicura delle prove"
       ],
-      "collegamenti": [
-        "Diritto → Informatica: il principio di privacy e protezione dei dati (cifratura, minimizzazione) come traduzione tecnica delle garanzie giuridiche per la vittima",
-        "Italiano → Diritto: la metafora della 'prigione domestica' e il tema dell'isolamento, riscontrabile nella letteratura sulla condizione femminile, accanto alla risposta normativa",
-        "Informatica → Diritto: il valore probatorio delle prove digitali raccolte e conservate in modo sicuro, e la loro ammissibilità nel procedimento penale",
-        "Diritto → Educazione Civica: il ruolo dello Stato tra repressione penale (Codice Rosso) e servizi di sostegno e prevenzione (1522)"
-      ],
-      "spuntoOrale": "Posso aprire dal paradosso del titolo: la casa, simbolo di sicurezza, che per molte vittime diventa il luogo meno sicuro, e da lì collegare dati, legge e soluzione tecnica.",
       "techDetail": {
         "stack": [
           "React Native (app cross-platform iOS/Android)",
@@ -112,7 +213,6 @@ window.PORTFOLIO = {
     {
       "id": "water-soil-pollution-clil",
       "titolo": "Water and soil pollution and the possible measures for preventing it",
-      "sottotitolo": "Proteggere acqua e suolo: una sfida tra scienza e diritto europeo",
       "periodo": "Primo Periodo Didattico",
       "discipline": [
         "Inglese",
@@ -134,19 +234,11 @@ window.PORTFOLIO = {
         "Direttiva 91/271/CEE sulle acque reflue urbane, sostituita dalla direttiva (UE) 2024/3019 dal 2027",
         "Agenda 2030: SDG 6 (acqua pulita) e SDG 15 (vita sulla terra); economia circolare e depurazione"
       ],
-      "collegamenti": [
-        "Inglese (CLIL) → Scienze: lessico tecnico-scientifico in lingua per descrivere fenomeni ambientali (pollution, runoff, eutrophication, bioaccumulation)",
-        "Scienze → Educazione Civica: l'Agenda 2030 come ponte tra conoscenza scientifica e responsabilità del cittadino",
-        "Diritto/Educazione Civica: il quadro normativo europeo (direttive UE) come strumento di tutela ambientale sovranazionale",
-        "Informatica: monitoraggio ambientale con sensori IoT e analisi dati per il controllo della qualità di acqua e suolo"
-      ],
-      "spuntoOrale": "Posso aprire collegando il lessico tecnico inglese del CLIL a un dato concreto: oltre l'80% delle acque reflue mondiali torna in natura senza depurazione, e da qui parte il discorso su cause e prevenzione.",
       "year": 5
     },
     {
       "id": "social-ethical-problems-internet",
       "titolo": "Social and ethical problems of the Internet",
-      "sottotitolo": "Quando la rete che connette diventa anche terreno di rischi e diritti",
       "periodo": "Primo Periodo Didattico",
       "discipline": [
         "Inglese",
@@ -169,13 +261,6 @@ window.PORTFOLIO = {
         "Principio DSA: ciò che è illecito offline è illecito anche online",
         "Digital divide e dipendenza: disuguaglianze di accesso e uso problematico"
       ],
-      "collegamenti": [
-        "Inglese → Informatica: il lessico tecnico (privacy, data, fake news) come ponte CLIL tra competenza linguistica e contenuti digitali",
-        "Diritto → Informatica: il GDPR impone scelte progettuali concrete (privacy by design, cifratura, gestione del consenso) nello sviluppo software",
-        "Diritto → Storia: l'evoluzione del concetto di privacy dalla Dichiarazione dei diritti alla tutela dei dati nell'era digitale",
-        "Informatica → Italiano: la disinformazione richiede pensiero critico e capacità di valutare e citare le fonti"
-      ],
-      "spuntoOrale": "Si può aprire chiedendo: chi è davvero proprietario dei nostri dati quando usiamo un'app gratuita? Da lì introdurre privacy, GDPR e diritto all'oblio.",
       "techDetail": {
         "stack": [],
         "funzionalita": [],
@@ -186,7 +271,6 @@ window.PORTFOLIO = {
     {
       "id": "pw-1522-piattaforma-segnalazioni",
       "titolo": "Progetto \"1522\" — Piattaforma sicura per la gestione di segnalazioni civiche",
-      "sottotitolo": "Quando la tecnologia diventa un presidio di tutela della persona",
       "periodo": "Secondo Periodo Didattico",
       "discipline": [
         "Informatica",
@@ -209,13 +293,6 @@ window.PORTFOLIO = {
         "Sicurezza: anonimato, cifratura, pseudonimizzazione e minimizzazione secondo il GDPR (Reg. UE 2016/679)",
         "Riferimento giuridico: stalking come reato ex art. 612-bis c.p., introdotto dalla L. 38/2009"
       ],
-      "collegamenti": [
-        "Informatica → Diritto: il GDPR (Reg. UE 2016/679, applicabile dal 25 maggio 2018) impone scelte tecniche concrete come cifratura e minimizzazione dei dati",
-        "Informatica → Sistemi e Reti: l'uso del protocollo HTTPS per garantire riservatezza e integrità dei dati in transito",
-        "Diritto → tema sociale: il reato di atti persecutori (art. 612-bis c.p., L. 38/2009) e gli strumenti di tutela come l'ammonimento del Questore",
-        "Informatica → Informatica: il passaggio dal modello concettuale E/R al modello logico relazionale e all'implementazione tramite ORM"
-      ],
-      "spuntoOrale": "Posso aprire raccontando da cosa nasce il nome del progetto: il 1522 è un numero che protegge le persone garantendo l'anonimato, e ho voluto chiedermi come si traduce quel principio in codice.",
       "techDetail": {
         "stack": [
           "Python",
@@ -239,7 +316,6 @@ window.PORTFOLIO = {
     {
       "id": "online-dangers-safe-internet",
       "titolo": "Online dangers and how to use the internet safely",
-      "sottotitolo": "Conoscere le minacce digitali è il primo presidio di sicurezza",
       "periodo": "Secondo Periodo Didattico",
       "discipline": [
         "Inglese",
@@ -261,18 +337,11 @@ window.PORTFOLIO = {
         "Autenticazione a due fattori (2FA): un secondo fattore (es. codice TOTP) oltre alla password",
         "Pensiero critico: diffidare dell'urgenza, verificare mittente e link, proteggere i dati personali"
       ],
-      "collegamenti": [
-        "Informatica → Inglese (CLIL): il lessico tecnico della cybersecurity (phishing, malware, 2FA) è nativamente inglese, il che spiega l'efficacia della trattazione bilingue del tema",
-        "Informatica → Diritto: la legge 71/2017 e l'art. 609-undecies c.p. mostrano come l'ordinamento giuridico rincorra e regoli i fenomeni tecnologici",
-        "Educazione Civica → Cittadinanza digitale: la sicurezza online come responsabilità individuale e collettiva, non solo problema tecnico"
-      ],
-      "spuntoOrale": "Aprirei chiedendo: il phishing attacca il computer o la persona? La risposta - la persona - sposta il discorso dalla tecnologia alla consapevolezza, cuore della sicurezza online.",
       "year": 5
     },
     {
       "id": "incontro-saviano-amore-non-muore",
       "titolo": "Incontro con Roberto Saviano a partire dal libro \"L'amore mio non muore\"",
-      "sottotitolo": "La scrittura come testimonianza civile e resistenza al potere criminale",
       "periodo": "Secondo Periodo Didattico",
       "discipline": [
         "Italiano",
@@ -295,19 +364,11 @@ window.PORTFOLIO = {
         "Libertà di manifestazione del pensiero e di stampa: art. 21 della Costituzione",
         "La scrittura come testimonianza civile: dare voce e nome alle vittime delle mafie"
       ],
-      "collegamenti": [
-        "Italiano → Diritto: la letteratura di impegno civile (Saviano) come strumento di tutela dell'art. 21 e della libertà di stampa",
-        "Storia → Diritto: la lotta dello Stato alle mafie e il riconoscimento giuridico delle vittime innocenti della criminalità organizzata",
-        "Italiano → Storia: il filone della narrativa di denuncia, da Sciascia a Saviano, come memoria storica del fenomeno mafioso",
-        "Diritto → Educazione civica: legalità come scelta quotidiana e responsabilità condivisa del cittadino"
-      ],
-      "spuntoOrale": "Posso aprire dicendo che l'incontro con Saviano mi ha mostrato come un libro possa essere un atto di coraggio: raccontare una vittima della 'ndrangheta significa difendere la libertà di stampa e la legalità.",
       "year": 5
     },
     {
       "id": "clil-ai-advantages-disadvantages",
       "titolo": "Advantages and Disadvantages of Artificial Intelligence",
-      "sottotitolo": "Una tecnologia che amplifica capacità umane e responsabilità insieme",
       "periodo": "Secondo Periodo Didattico",
       "discipline": [
         "Inglese",
@@ -330,19 +391,11 @@ window.PORTFOLIO = {
         "Rischi: bias algoritmico, impatto sull'occupazione, sorveglianza e privacy, deepfake",
         "Nodo etico: responsabilità (accountability) e opacità dei modelli black box, necessità di controllo umano"
       ],
-      "collegamenti": [
-        "Informatica → Filosofia: il problema della responsabilità morale di un agente non umano e l'etica dell'accountability",
-        "Inglese → Informatica: padronanza del lessico tecnico (bias, deepfake, black box) e capacità di esporre il tema in lingua",
-        "Filosofia → Diritto: dal dibattito etico sul controllo umano alla sua traduzione normativa nell'AI Act europeo",
-        "Informatica → Storia: l'automazione come nuova rivoluzione del lavoro, in continuità con quella industriale"
-      ],
-      "spuntoOrale": "Posso aprire con il doppio volto dell'IA: la stessa rete neurale che diagnostica un tumore può generare un deepfake, e da qui spiegare perché serve l'AI Act.",
       "year": 5
     },
     {
       "id": "lett-levi-zona-grigia",
       "titolo": "La prigionia del lager: Primo Levi e la \"zona grigia\" e la vergogna del sopravvissuto",
-      "sottotitolo": "Oltre la divisione netta tra vittime e carnefici",
       "periodo": "Secondo Periodo Didattico",
       "discipline": [
         "Italiano",
@@ -365,19 +418,11 @@ window.PORTFOLIO = {
         "Vergogna del sopravvissuto: colpa di essersi salvati al posto di altri; i veri testimoni sono i 'sommersi'",
         "Testimonianza come dovere di memoria, non come vendetta"
       ],
-      "collegamenti": [
-        "Storia → Italiano: la Shoah e il sistema concentrazionario nazista come contesto storico della testimonianza di Levi",
-        "Filosofia → Italiano: libero arbitrio e responsabilità nelle situazioni-limite; Hannah Arendt e la 'banalità del male' come confronto con la zona grigia",
-        "Italiano → Storia: il dovere di memoria e il valore civile della testimonianza contro il negazionismo",
-        "Storia → Filosofia: i totalitarismi del Novecento e i meccanismi di disumanizzazione e complicità coatta"
-      ],
-      "spuntoOrale": "Si può aprire chiedendosi se, di fronte al lager, esistano davvero solo vittime e carnefici: la \"zona grigia\" di Levi nasce proprio per dire di no.",
       "year": 5
     },
     {
       "id": "storia-aktion-t4-lebensborn",
       "titolo": "Le altre \"operazioni\" naziste: Aktion T4 e progetto Lebensborn",
-      "sottotitolo": "Quando lo Stato decide chi merita di nascere e di vivere",
       "periodo": "Secondo Periodo Didattico",
       "discipline": [
         "Storia",
@@ -400,19 +445,11 @@ window.PORTFOLIO = {
         "Lebensborn: fondato da Heinrich Himmler nel 1935, gestito dalle SS, esteso ai territori occupati con rapimenti di bambini (soprattutto dalla Polonia)",
         "Art. 3 Cost.: \"pari dignità sociale\" e uguaglianza senza distinzione di razza e condizioni personali"
       ],
-      "collegamenti": [
-        "Storia → Diritto: dalle \"vite indegne\" del nazismo all'art. 3 della Costituzione (pari dignità sociale) e all'art. 32 (tutela della salute come diritto, non selezione)",
-        "Storia → Filosofia: l'eugenetica come degenerazione del darwinismo sociale, contrapposta all'imperativo kantiano dell'uomo come fine e mai come mezzo",
-        "Filosofia → Diritto: il concetto di dignità umana da Kant alla Dichiarazione universale dei diritti dell'uomo del 1948",
-        "Storia → Storia: Aktion T4 come \"laboratorio\" tecnico (camere a gas, personale) della successiva Shoah"
-      ],
-      "spuntoOrale": "Posso aprire ricordando che, prima dei campi di sterminio, il nazismo aveva già stabilito chi avesse diritto di vivere: l'Aktion T4 eliminava i disabili, il Lebensborn fabbricava i \"puri\". Due operazioni opposte, una sola idea di eugenetica di Stato.",
       "year": 5
     },
     {
       "id": "diritto-costituzione-principi-fondamentali",
       "titolo": "La Costituzione e i suoi principi fondamentali (articoli 1-12)",
-      "sottotitolo": "Dodici articoli che traducono i valori della Repubblica in regole vive",
       "periodo": "Secondo Periodo Didattico",
       "discipline": [
         "Diritto",
@@ -434,19 +471,11 @@ window.PORTFOLIO = {
         "Art. 11: ripudio della guerra come strumento di offesa e mezzo di risoluzione delle controversie",
         "Art. 9: tutela di paesaggio e patrimonio; dal 2022 anche ambiente, biodiversità ed ecosistemi"
       ],
-      "collegamenti": [
-        "Diritto → Cittadinanza: l'art. 3, 2° comma (uguaglianza sostanziale) è la base costituzionale del contrasto alla violenza di genere e delle politiche di pari opportunità (collegamento con T4)",
-        "Diritto → Diritto: l'art. 11 (ripudio della guerra) si lega all'art. 21 (libertà di manifestazione del pensiero), perché una società di pace richiede libero dibattito e dissenso",
-        "Storia → Diritto: gli articoli 7-8 nascono dal superamento dello Statuto Albertino e dei Patti Lateranensi del 1929, frutto del compromesso costituente tra forze cattoliche, liberali e di sinistra",
-        "Diritto → Attualità: l'art. 9 riformato nel 2022 collega la Costituzione ai temi ambientali e alla responsabilità verso le generazioni future"
-      ],
-      "spuntoOrale": "Posso aprire osservando che i primi dodici articoli non sono una premessa decorativa, ma il codice genetico della Repubblica: ogni legge successiva va letta alla loro luce.",
       "year": 5
     },
     {
       "id": "storia-movimento-68",
       "titolo": "Il movimento del '68",
-      "sottotitolo": "Quando una generazione mise in discussione l'autorità",
       "periodo": "Secondo Periodo Didattico",
       "discipline": [
         "Storia",
@@ -469,176 +498,7 @@ window.PORTFOLIO = {
         "Autunno caldo 1969: lotte operaie, aumenti salariali e diritto di assemblea",
         "Statuto dei lavoratori: Legge 20 maggio 1970, n. 300"
       ],
-      "collegamenti": [
-        "Storia -> Filosofia: l'influenza della Scuola di Francoforte (Marcuse, 'L'uomo a una dimensione') e della critica all'autoritarismo sul pensiero della contestazione",
-        "Storia -> Italiano: Pier Paolo Pasolini e la poesia 'Il PCI ai giovani', critica controcorrente verso gli studenti di Valle Giulia",
-        "Storia -> Diritto: dall'autunno caldo allo Statuto dei lavoratori, esempio di come il conflitto sociale si traduce in norma giuridica",
-        "Storia -> Educazione civica: nascita di nuovi diritti civili (divorzio, femminismo) e ampliamento della partecipazione democratica"
-      ],
-      "spuntoOrale": "Posso aprire chiedendo: cosa accomuna uno studente alla Sorbona e un operaio della Fiat nel 1969? La risposta — il rifiuto dell'autorita imposta — introduce l'intero movimento.",
       "year": 5
-    },
-    {
-      "id": "mattanza",
-      "year": 3,
-      "titolo": "La Mattanza",
-      "sottotitolo": "Tradizione, identità e dilemma etico.",
-      "discipline": [
-        "Italiano"
-      ],
-      "lingua": "IT",
-      "tipo": "Tema",
-      "sommario": "La mattanza, antica tecnica di pesca del tonno in Sicilia: il legame tra cultura, identità territoriale e le implicazioni etiche e ambientali di una pratica secolare.",
-      "corpo": [
-        "La mattanza è l'antico sistema di pesca del tonno rosso praticato per secoli lungo le coste siciliane, in particolare a Favignana. Più che una semplice tecnica, è un rito collettivo scandito da regole, dai canti di lavoro (le cialome) e da una rigida gerarchia guidata dal rais. Studiarla significa avvicinarsi a una cultura popolare fatta di lavoro, comunità e memoria.",
-        "Il tema apre però anche un dilemma etico e ambientale. La pesca intensiva ha portato il tonno rosso a forte rischio, imponendo oggi quote e tutele internazionali. La mattanza diventa così un caso emblematico del rapporto tra rispetto delle tradizioni e sostenibilità."
-      ],
-      "puntiChiave": [
-        "Tecnica tradizionale di pesca del tonno rosso (Favignana, Sicilia)",
-        "La figura del rais e i canti di lavoro (cialome)",
-        "Tonno rosso a rischio: quote e tutele internazionali",
-        "Tensione tra tradizione culturale e sostenibilità ambientale"
-      ],
-      "collegamenti": [
-        "Italiano → cultura popolare e identità territoriale",
-        "Educazione ambientale → pesca sostenibile e tutela delle specie"
-      ],
-      "spuntoOrale": "Partire dalla mattanza come rito identitario per arrivare al tema attuale della sostenibilità ambientale."
-    },
-    {
-      "id": "codice-fiscale",
-      "year": 3,
-      "titolo": "Codice Fiscale",
-      "sottotitolo": "L'identità del cittadino, in un algoritmo.",
-      "discipline": [
-        "Informatica"
-      ],
-      "lingua": "IT",
-      "tipo": "Progetto",
-      "sommario": "Il codice fiscale come strumento di identificazione del cittadino: analisi della struttura e delle norme, con implementazione di un algoritmo per il calcolo e la verifica.",
-      "corpo": [
-        "Il codice fiscale è il principale strumento di identificazione del cittadino nei rapporti con la Pubblica Amministrazione: un codice alfanumerico di 16 caratteri che codifica in modo univoco cognome, nome, data e luogo di nascita e sesso della persona.",
-        "Il progetto, a indirizzo informatico, studia le regole di costruzione del codice e le traduce in un algoritmo capace di calcolarlo e di verificarne la correttezza tramite il carattere di controllo finale. Si affronta anche il caso dell'omocodia, cioè la coincidenza di codici tra persone diverse, e il modo in cui viene risolta."
-      ],
-      "puntiChiave": [
-        "16 caratteri: cognome, nome, data/luogo di nascita, sesso",
-        "Carattere di controllo finale per validare il codice",
-        "Gestione dell'omocodia",
-        "Dall'identità del cittadino alla cittadinanza digitale"
-      ],
-      "collegamenti": [
-        "Informatica → algoritmi, stringhe e controllo dei dati",
-        "Diritto → identificazione del cittadino e PA digitale"
-      ],
-      "spuntoOrale": "Mostrare come una regola amministrativa diventi un algoritmo deterministico, unendo informatica e cittadinanza.",
-      "techDetail": {
-        "stack": [
-          "Algoritmo di codifica",
-          "Carattere di controllo",
-          "Gestione omocodia"
-        ],
-        "funzionalita": [
-          "Calcolo del codice dai dati anagrafici",
-          "Verifica di validità del codice inserito",
-          "Gestione dei casi di omocodia"
-        ],
-        "nota": "Un piccolo progetto che traduce una norma in codice: input anagrafici, output un identificativo univoco e verificabile."
-      }
-    },
-    {
-      "id": "zoomafia",
-      "year": 3,
-      "titolo": "Zoomafia",
-      "sottotitolo": "Quando la criminalità sfrutta gli animali.",
-      "discipline": [
-        "Storia",
-        "Diritto"
-      ],
-      "lingua": "IT",
-      "tipo": "Tema",
-      "sommario": "Il fenomeno della zoomafia in Italia: lo sfruttamento illegale degli animali da parte della criminalità organizzata e gli strumenti normativi di contrasto.",
-      "corpo": [
-        "Con il termine 'zoomafia' si indica l'insieme delle attività illecite legate allo sfruttamento degli animali e gestite dalla criminalità organizzata: combattimenti tra cani, corse clandestine di cavalli, scommesse illegali, traffico e bracconaggio. È un business che muove ingenti somme e si intreccia con altre attività criminali.",
-        "Il tema permette di riflettere sul rapporto tra legalità, tutela degli animali e contrasto alle mafie. La normativa italiana ha progressivamente rafforzato le pene contro i reati a danno degli animali, riconoscendone una crescente rilevanza civile ed etica."
-      ],
-      "puntiChiave": [
-        "Zoomafia: sfruttamento illegale degli animali da parte delle mafie",
-        "Combattimenti, corse clandestine, scommesse, bracconaggio",
-        "Intreccio con le altre attività della criminalità organizzata",
-        "Rafforzamento progressivo delle tutele giuridiche per gli animali"
-      ],
-      "collegamenti": [
-        "Storia/Diritto → criminalità organizzata e legalità",
-        "Educazione civica → rispetto degli animali e dell'ambiente"
-      ],
-      "spuntoOrale": "Usare la zoomafia per mostrare un volto meno noto delle mafie e collegarlo al tema della legalità."
-    },
-    {
-      "id": "quiz-patente",
-      "year": 4,
-      "titolo": "Quiz della Patente",
-      "sottotitolo": "Educazione stradale in versione digitale.",
-      "discipline": [
-        "Informatica"
-      ],
-      "lingua": "IT",
-      "tipo": "Progetto",
-      "sommario": "Sviluppo di un'applicazione che simula il quiz dell'esame della patente, collegando cittadinanza digitale, educazione stradale e responsabilità civica.",
-      "corpo": [
-        "Il progetto consiste in un'applicazione che riproduce la prova teorica dell'esame di guida: un archivio di quesiti vero/falso, la selezione casuale delle domande, la gestione del tempo e il calcolo degli errori secondo le regole reali dell'esame.",
-        "Oltre all'aspetto tecnico, il lavoro ha un valore civico: l'educazione stradale è una forma di responsabilità verso sé stessi e verso gli altri. L'applicazione unisce così le competenze informatiche alla promozione di comportamenti corretti sulla strada."
-      ],
-      "puntiChiave": [
-        "Simulazione della prova teorica della patente",
-        "Archivio quesiti, estrazione casuale, gestione di tempo ed errori",
-        "Educazione stradale come responsabilità civica",
-        "Cittadinanza digitale: la tecnologia al servizio dell'apprendimento"
-      ],
-      "collegamenti": [
-        "Informatica → sviluppo di applicazioni e gestione dei dati",
-        "Educazione stradale → responsabilità e sicurezza"
-      ],
-      "spuntoOrale": "Presentare l'app come esempio di tecnologia 'civica': il software che educa a comportamenti responsabili.",
-      "techDetail": {
-        "stack": [
-          "Applicazione web",
-          "Database di quesiti",
-          "Logica d'esame (timer + errori)"
-        ],
-        "funzionalita": [
-          "Estrazione casuale dei quesiti",
-          "Cronometro e conteggio degli errori come all'esame reale",
-          "Esito finale promosso/respinto"
-        ],
-        "nota": "Una web app che riproduce fedelmente le regole dell'esame di teoria della patente."
-      }
-    },
-    {
-      "id": "popoli-antichi",
-      "year": 4,
-      "titolo": "Popoli Antichi",
-      "sottotitolo": "Alle origini dell'idea di cittadinanza.",
-      "discipline": [
-        "Storia"
-      ],
-      "lingua": "IT",
-      "tipo": "Tema",
-      "sommario": "Le prime civiltà e le loro strutture sociali e politiche, con una riflessione sul concetto di cittadinanza nelle società del passato.",
-      "corpo": [
-        "Lo studio delle prime grandi civiltà permette di osservare la nascita delle strutture sociali e politiche: dalle città-stato alle prime forme di organizzazione del potere, dalle leggi scritte alla distinzione tra chi era 'cittadino' e chi ne era escluso.",
-        "Confrontare quelle società con la nostra aiuta a comprendere quanto sia stata lunga e conquistata l'evoluzione del concetto di cittadinanza, fino ai diritti universali riconosciuti oggi dalle costituzioni moderne."
-      ],
-      "puntiChiave": [
-        "Nascita delle strutture sociali e politiche nelle prime civiltà",
-        "Prime forme di legge scritta e di organizzazione del potere",
-        "Il concetto di 'cittadino' nel mondo antico",
-        "Confronto con la cittadinanza e i diritti moderni"
-      ],
-      "collegamenti": [
-        "Storia → origini delle istituzioni politiche",
-        "Diritto → evoluzione del concetto di cittadinanza"
-      ],
-      "spuntoOrale": "Collegare l'idea antica di cittadinanza al percorso che porta ai principi della Costituzione."
     }
   ]
 };
