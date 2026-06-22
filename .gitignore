@@ -1,0 +1,11 @@
+# server di sviluppo locale (non serve a GitHub Pages)
+_devserver.cjs
+
+# sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# editor
+.vscode/
+.idea/
