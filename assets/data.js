@@ -268,15 +268,15 @@ window.PORTFOLIO = {
         "Inglese ed educazione civica"
       ],
       "tipo": "Tema",
-      "sommario": "I problemi sociali ed etici di Internet: privacy, fake news, dipendenza e odio online. Un modulo svolto in inglese.",
+      "sommario": "The social and ethical problems of the Internet: privacy, fake news, online addiction and hate speech.",
       "corpo": [
-        "Ho analizzato i lati problematici di Internet: la privacy e l'uso dei nostri dati, la diffusione delle fake news, il divario digitale, la dipendenza e l'odio online.",
-        "Il tema, svolto in inglese, porta a una domanda di cittadinanza: come usare la rete in modo responsabile."
+        "The Internet has changed the way we communicate, but it also raises ethical problems. The main one is privacy: everything we do online leaves data that companies collect and use.",
+        "Other problems are fake news, the digital divide, online addiction and hate speech. Using the Internet well means being aware of these risks."
       ],
       "puntiChiave": [
-        "Privacy e uso dei dati personali",
-        "Fake news e disinformazione",
-        "Dipendenza, hate speech e divario digitale"
+        "Privacy and personal data",
+        "Fake news and disinformation",
+        "Addiction, hate speech and the digital divide"
       ]
     },
     {
@@ -287,15 +287,15 @@ window.PORTFOLIO = {
         "Inglese ed educazione civica"
       ],
       "tipo": "Tema",
-      "sommario": "Vantaggi e rischi dell'intelligenza artificiale: dall'automazione e la medicina ai bias, alla sorveglianza e ai deepfake. Modulo in inglese.",
+      "sommario": "The advantages and disadvantages of Artificial Intelligence, from automation and medicine to bias, surveillance and deepfakes.",
       "corpo": [
-        "Ho messo a confronto i vantaggi dell'intelligenza artificiale — automazione, medicina, analisi dei dati, accessibilità — con i suoi rischi: pregiudizi negli algoritmi, impatto sul lavoro, sorveglianza e deepfake.",
-        "Il punto non è essere a favore o contro, ma capire come governarla."
+        "Artificial Intelligence has many advantages: it can automate tasks, help doctors with diagnosis, analyse large amounts of data and support people with disabilities.",
+        "But it also has disadvantages: bias in the algorithms, the impact on jobs, surveillance and deepfakes. The real question is not whether AI is good or bad, but how we can control it, for example with the European AI Act."
       ],
       "puntiChiave": [
-        "Vantaggi: automazione, medicina, analisi dei dati",
-        "Rischi: bias, lavoro, sorveglianza, deepfake",
-        "La necessità di regole (l'AI Act europeo)"
+        "Advantages: automation, medicine, data analysis",
+        "Disadvantages: bias, jobs, surveillance, deepfakes",
+        "The need for rules: the European AI Act"
       ]
     },
     {
@@ -306,15 +306,15 @@ window.PORTFOLIO = {
         "Inglese ed educazione civica"
       ],
       "tipo": "Tema",
-      "sommario": "I pericoli della rete (phishing, malware, cyberbullismo) e le regole per navigare sicuri. Modulo in inglese.",
+      "sommario": "The dangers of the Internet - phishing, malware, cyberbullying - and the rules to stay safe online.",
       "corpo": [
-        "Ho studiato le principali minacce online — phishing, malware, truffe, cyberbullismo — e il fatto che spesso colpiscono la persona più che il computer.",
-        "Da qui le buone abitudini per difendersi: password forti, autenticazione a due fattori, attenzione ai link e spirito critico."
+        "There are many dangers online: phishing, malware, scams and cyberbullying. Very often they attack the person more than the computer, by tricking the user.",
+        "To stay safe we should use strong passwords, turn on two-factor authentication, be careful with suspicious links and think critically about what we read."
       ],
       "puntiChiave": [
-        "Le minacce: phishing, malware, cyberbullismo",
-        "Password robuste e autenticazione a due fattori",
-        "Il pensiero critico come prima difesa"
+        "The threats: phishing, malware, cyberbullying",
+        "Strong passwords and two-factor authentication",
+        "Critical thinking as the first defence"
       ]
     },
     {
