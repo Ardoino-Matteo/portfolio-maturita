@@ -303,6 +303,63 @@ window.PORTFOLIO = {
         "La vergogna del sopravvissuto",
         "La testimonianza come dovere di memoria"
       ]
+    },
+    {
+      "id": "internet-problems",
+      "year": 5,
+      "titolo": "Social and ethical problems of Internet",
+      "discipline": [
+        "Inglese"
+      ],
+      "tipo": "Tema",
+      "sommario": "I problemi sociali ed etici di Internet: privacy, fake news, dipendenza e odio online. Un modulo svolto in inglese.",
+      "corpo": [
+        "Ho analizzato i lati problematici di Internet: la privacy e l'uso dei nostri dati, la diffusione delle fake news, il divario digitale, la dipendenza e l'odio online.",
+        "Il tema, svolto in inglese, porta a una domanda di cittadinanza: come usare la rete in modo responsabile."
+      ],
+      "puntiChiave": [
+        "Privacy e uso dei dati personali",
+        "Fake news e disinformazione",
+        "Dipendenza, hate speech e divario digitale"
+      ]
+    },
+    {
+      "id": "ai-pro-contro",
+      "year": 5,
+      "titolo": "Advantages and disadvantages of AI",
+      "discipline": [
+        "Inglese"
+      ],
+      "tipo": "Tema",
+      "sommario": "Vantaggi e rischi dell'intelligenza artificiale: dall'automazione e la medicina ai bias, alla sorveglianza e ai deepfake. Modulo in inglese.",
+      "corpo": [
+        "Ho messo a confronto i vantaggi dell'intelligenza artificiale — automazione, medicina, analisi dei dati, accessibilità — con i suoi rischi: pregiudizi negli algoritmi, impatto sul lavoro, sorveglianza e deepfake.",
+        "Il punto non è essere a favore o contro, ma capire come governarla."
+      ],
+      "puntiChiave": [
+        "Vantaggi: automazione, medicina, analisi dei dati",
+        "Rischi: bias, lavoro, sorveglianza, deepfake",
+        "La necessità di regole (l'AI Act europeo)"
+      ]
+    },
+    {
+      "id": "online-dangers",
+      "year": 5,
+      "titolo": "Online dangers and how to use the Internet safely",
+      "discipline": [
+        "Inglese"
+      ],
+      "tipo": "Tema",
+      "sommario": "I pericoli della rete (phishing, malware, cyberbullismo) e le regole per navigare sicuri. Modulo in inglese.",
+      "corpo": [
+        "Ho studiato le principali minacce online — phishing, malware, truffe, cyberbullismo — e il fatto che spesso colpiscono la persona più che il computer.",
+        "Da qui le buone abitudini per difendersi: password forti, autenticazione a due fattori, attenzione ai link e spirito critico."
+      ],
+      "puntiChiave": [
+        "Le minacce: phishing, malware, cyberbullismo",
+        "Password robuste e autenticazione a due fattori",
+        "Il pensiero critico come prima difesa"
+      ]
     }
   ]
 };
