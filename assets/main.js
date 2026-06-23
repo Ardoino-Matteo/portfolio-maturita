@@ -28,8 +28,7 @@
     5: { label: '5° Anno', short: '5ª', color: '#f472b6', cls: 'y5' },
   };
   const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-  const tag = (name) => `<span class="tag" style="color:${discColor(name)};border-color:${discColor(name)}33">${esc(name)}</span>`;
-  const langPill = (l) => l === 'EN-CLIL' ? `<span class="card__lang en">EN · CLIL</span>` : `<span class="card__lang it">ITA</span>`;
+  const tag = (name) => `<span class="tag">${esc(name)}</span>`;
   const hasTech = (t) => t.techDetail && Array.isArray(t.techDetail.stack) && t.techDetail.stack.length > 0;
 
   /* ---------- STATS (home) ---------- */
@@ -37,37 +36,26 @@
     const host = $('#stats'); if (!host) return;
     const disc = new Set();
     D.topics.forEach(t => t.discipline.forEach(d => disc.add(d.toLowerCase())));
-    const pw = D.topics.filter(t => t.tipo === 'Project Work').length;
+    const pw = D.topics.filter(t => t.tipo === 'Progetto').length;
     const data = [
       { n: 5, l: 'Anni di superiori' },
-      { n: D.topics.length, l: 'Progetti' },
-      { n: disc.size, l: 'Materie coinvolte' },
-      { n: pw, l: 'Project work' },
+      { n: D.topics.length, l: 'Progetti totali' },
+      { n: disc.size, l: 'Materie' },
+      { n: pw, l: 'Progetti di coding' },
     ];
     host.innerHTML = data.map(d => `<div class="cell"><div class="num" data-to="${d.n}">0</div><div class="lbl">${d.l}</div></div>`).join('');
   }
 
   /* ---------- CARD ---------- */
   function cardHTML(t) {
-    const accent = discColor(t.discipline[0]);
     const y = YEAR[t.year] || YEAR[5];
-    const yearChip = `<span style="font-family:var(--mono);font-size:10px;font-weight:600;padding:4px 8px;border-radius:6px;color:${y.color};background:${y.color}14;border:1px solid ${y.color}33">${y.short}</span>`;
-    const tags = t.discipline.map(tag).join('');
+    const materia = t.discipline.join(' · ');
     return `
-      <article class="card reveal" data-id="${t.id}" data-h style="--accent-line:${accent}55">
-        <div class="card__top">
-          <div style="display:flex;gap:8px;align-items:center">
-            ${yearChip}
-            <span class="card__type"><span class="ico" style="color:${accent}">${tipoIco(t.tipo)}</span>${esc(t.tipo)}</span>
-          </div>
-          ${langPill(t.lingua)}
-        </div>
+      <article class="card reveal" data-id="${t.id}" data-h>
+        <div class="card__meta"><span>${y.short}</span><span class="sep">/</span><span>${esc(materia)}</span><span class="sep">/</span><span>${esc(t.tipo)}</span></div>
         <h4>${esc(t.titolo)}</h4>
         <p class="card__summary">${esc(t.sommario)}</p>
-        <div class="card__foot">
-          <div class="tags">${tags}</div>
-          <span class="card__open">Approfondisci →</span>
-        </div>
+        <span class="card__open">Leggi →</span>
       </article>`;
   }
 
@@ -98,12 +86,10 @@
 
   /* ---------- FILTRI (ed-civica) ---------- */
   const FILTERS = [
-    { id: 'all', label: 'Tutti',          pred: () => true },
-    { id: 'y3',  label: '3° Anno',        pred: (t) => t.year === 3 },
-    { id: 'y4',  label: '4° Anno',        pred: (t) => t.year === 4 },
-    { id: 'y5',  label: '5° Anno',        pred: (t) => t.year === 5 },
-    { id: 'pw',  label: 'Project Work',   pred: (t) => t.tipo === 'Project Work' },
-    { id: 'clil',label: 'Inglese · CLIL', pred: (t) => t.lingua === 'EN-CLIL' },
+    { id: 'all', label: 'Tutti',   pred: () => true },
+    { id: 'y3',  label: '3° Anno', pred: (t) => t.year === 3 },
+    { id: 'y4',  label: '4° Anno', pred: (t) => t.year === 4 },
+    { id: 'y5',  label: '5° Anno', pred: (t) => t.year === 5 },
   ];
   function renderFilters() {
     const host = $('#filters'); if (!host) return;
@@ -127,8 +113,8 @@
     const card = $('#aboutCard');
     if (card) card.innerHTML = p.fatti.map(f => `
       <div class="about__row">
-        <span class="ico">${f.ico}</span>
-        <div><div class="k">${esc(f.k)}</div><div class="v">${esc(f.v)}</div></div>
+        <span class="k">${esc(f.k)}</span>
+        <span class="v">${esc(f.v)}</span>
       </div>`).join('');
     const sk = $('#skills');
     if (sk && p.competenze) sk.innerHTML = p.competenze.map(s => `<span class="skill">${esc(s)}</span>`).join('');
@@ -140,7 +126,7 @@
     const t = D.topics.find(x => x.id === id); if (!t) return;
     const body = (t.corpo || []).map(p => `<p>${esc(p)}</p>`).join('');
     const punti = (t.puntiChiave || []).map(k => `<li>${esc(k)}</li>`).join('');
-    const tags = t.discipline.map(tag).join('') + langPill(t.lingua);
+    const tags = t.discipline.map(tag).join('');
     const y = YEAR[t.year] || YEAR[5];
     let tech = '';
     if (hasTech(t)) {
@@ -149,10 +135,9 @@
       tech = `<div class="tech"><div class="tech__head">⚙ Dettaglio tecnico</div><div class="chips">${chips}</div>
         <ul class="tech__feats">${feats}</ul>${t.techDetail.nota ? `<div class="tech__note">${esc(t.techDetail.nota)}</div>` : ''}</div>`;
     }
-    const periodo = t.periodo ? ` · ${esc(t.periodo)}` : '';
     $('#modalInner').innerHTML = `
       <button class="modal__close" id="modalClose" aria-label="Chiudi" data-h>✕</button>
-      <div class="modal__eyebrow"><span style="color:${y.color}">${y.label}</span> · <span style="color:var(--accent2)">${tipoIco(t.tipo)} ${esc(t.tipo)}</span>${periodo}</div>
+      <div class="modal__eyebrow">${y.label} · ${esc(t.tipo)}</div>
       <h3>${esc(t.titolo)}</h3>
       <div class="modal__tags">${tags}</div>
       <div class="modal__body">${body}</div>
