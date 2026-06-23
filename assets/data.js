@@ -118,8 +118,7 @@ window.PORTFOLIO = {
       "year": 5,
       "titolo": "Lager",
       "discipline": [
-        "Storia",
-        "Filosofia"
+        "Storia"
       ],
       "tipo": "Tema",
       "sommario": "I lager nazisti e la disumanizzazione dell'uomo: un sistema che ha negato ogni diritto e ogni dignità.",
@@ -138,8 +137,7 @@ window.PORTFOLIO = {
       "year": 5,
       "titolo": "1522",
       "discipline": [
-        "Informatica",
-        "Diritto"
+        "Informatica"
       ],
       "tipo": "Progetto",
       "sommario": "Una piattaforma per gestire le segnalazioni in sicurezza, ispirata al 1522, il numero contro la violenza. Database con modello E/R e back-end in Django.",
@@ -172,8 +170,7 @@ window.PORTFOLIO = {
       "year": 5,
       "titolo": "Aktion T4 e progetto Lebensborn",
       "discipline": [
-        "Storia",
-        "Filosofia"
+        "Storia"
       ],
       "tipo": "Tema",
       "sommario": "Le due facce dell'eugenetica nazista: l'Aktion T4, lo sterminio dei disabili, e il Lebensborn, il progetto per creare bambini 'puri'.",
@@ -192,8 +189,7 @@ window.PORTFOLIO = {
       "year": 5,
       "titolo": "'68 e Costituzione",
       "discipline": [
-        "Storia",
-        "Diritto"
+        "Storia e cultura generale"
       ],
       "tipo": "Tema",
       "sommario": "Il movimento del '68 e i principi della Costituzione: la spinta ai diritti civili e i valori su cui si fonda la Repubblica.",
@@ -212,7 +208,7 @@ window.PORTFOLIO = {
       "year": 5,
       "titolo": "La prigione domestica",
       "discipline": [
-        "Diritto"
+        "Cultura generale ed educazione civica"
       ],
       "tipo": "Tema",
       "sommario": "La violenza domestica e di genere: il fenomeno, la legge (il Codice Rosso) e il numero 1522 a tutela delle vittime.",
@@ -231,7 +227,7 @@ window.PORTFOLIO = {
       "year": 5,
       "titolo": "L'amore mio non muore — Roberto Saviano",
       "discipline": [
-        "Italiano"
+        "Educazione civica e attualità"
       ],
       "tipo": "Lettura",
       "sommario": "Il libro di Roberto Saviano sulla storia vera di Rossella Casini, vittima della 'ndrangheta: la scrittura come impegno civile.",
@@ -250,8 +246,7 @@ window.PORTFOLIO = {
       "year": 5,
       "titolo": "La zona grigia — Primo Levi",
       "discipline": [
-        "Italiano",
-        "Storia"
+        "Storia ed educazione civica"
       ],
       "tipo": "Lettura",
       "sommario": "Il concetto di 'zona grigia' di Primo Levi e la vergogna del sopravvissuto: lo spazio ambiguo tra vittime e carnefici nel lager.",
@@ -270,7 +265,7 @@ window.PORTFOLIO = {
       "year": 5,
       "titolo": "Social and ethical problems of Internet",
       "discipline": [
-        "Inglese"
+        "Inglese ed educazione civica"
       ],
       "tipo": "Tema",
       "sommario": "I problemi sociali ed etici di Internet: privacy, fake news, dipendenza e odio online. Un modulo svolto in inglese.",
@@ -289,7 +284,7 @@ window.PORTFOLIO = {
       "year": 5,
       "titolo": "Advantages and disadvantages of AI",
       "discipline": [
-        "Inglese"
+        "Inglese ed educazione civica"
       ],
       "tipo": "Tema",
       "sommario": "Vantaggi e rischi dell'intelligenza artificiale: dall'automazione e la medicina ai bias, alla sorveglianza e ai deepfake. Modulo in inglese.",
@@ -308,7 +303,7 @@ window.PORTFOLIO = {
       "year": 5,
       "titolo": "Online dangers and how to use the Internet safely",
       "discipline": [
-        "Inglese"
+        "Inglese ed educazione civica"
       ],
       "tipo": "Tema",
       "sommario": "I pericoli della rete (phishing, malware, cyberbullismo) e le regole per navigare sicuri. Modulo in inglese.",
@@ -327,8 +322,7 @@ window.PORTFOLIO = {
       "year": 4,
       "titolo": "I Pellerossa",
       "discipline": [
-        "Italiano",
-        "Storia"
+        "Italiano & Storia"
       ],
       "tipo": "Tema",
       "sommario": "Un approfondimento sui nativi americani: origini, tradizioni e cultura, e il loro posto nella storia del continente americano.",

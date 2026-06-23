@@ -61,9 +61,9 @@ python -m http.server 4321
 Immagini da Wikimedia Commons (licenze libere). Fonti e licenze:
 
 - **codice-fiscale** — Code on computer monitor (Unsplash).jpg · Markus Spiske markusspiske · CC0
-- **quiz-patente** — Direction of parking road sign in Italy.jpg · International Driving Authority · CC BY-SA 4.0
+- **quiz-patente** — In a classroom of a driving school in Beitun.jpg · Dquai · CC BY-SA 4.0
 - **lager** — Selection ramp, Auschwitz II (Birkenau), Poland1.jpg · Diego Delso · CC BY-SA 3.0
-- **1522** — BalticServers data center.jpg · BalticServers.com · CC BY-SA 3.0
+- **1522** — Zapatos rojos - Elina Chauvet.jpg · Montserrat Boix · CC BY-SA 4.0
 - **saviano** — Roberto Saviano, 2024.jpg · Elena Ternovaja · CC BY-SA 3.0
 - **zona-grigia** — Primo Levi.jpg · Unknown (Mondadori Publishers) · Public domain
 - **internet-problems** — Social Media App Icons On The Screen of A Smartphone.jpg · mikemacmarketing · CC BY 2.0
