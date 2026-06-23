@@ -8,15 +8,6 @@
     "source": "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
   },
   {
-    "id": "ndrangheta",
-    "file": "ndrangheta.jpg",
-    "title": "Calabria, Italy ESA23474313.tiff",
-    "author": "European Space Agency",
-    "license": "Attribution",
-    "source": "https://commons.wikimedia.org/wiki/File:Calabria,_Italy_ESA23474313.tiff",
-    "kb": 473
-  },
-  {
     "id": "quiz-patente",
     "file": "quiz-patente.jpg",
     "title": "Direction of parking road sign in Italy.jpg",
@@ -24,15 +15,6 @@
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Direction_of_parking_road_sign_in_Italy.jpg",
     "kb": 1770
-  },
-  {
-    "id": "presbiterianesimo",
-    "file": "presbiterianesimo.jpg",
-    "title": "John Calvin Titian B.jpg",
-    "author": "After Cristofano dell'Altissimo",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:John_Calvin_Titian_B.jpg",
-    "kb": 420
   },
   {
     "id": "lager",
@@ -126,5 +108,21 @@
     "author": "U.S. Air Force 175WMANG by Staff Sgt. Laura Virtue",
     "license": "Public domain",
     "source": "https://commons.wikimedia.org/wiki/File:Maryland_Air_National_Guard_cyber_operators_exercise_with_Romanian_counterparts_(9421557).jpg"
+  },
+  {
+    "id": "pellerossa",
+    "file": "pellerossa.jpg",
+    "title": "Chief Joseph by Edward Sheriff Curtis.jpg",
+    "author": "Edward S. Curtis / Adam Cuerden",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Chief_Joseph_by_Edward_Sheriff_Curtis.jpg"
+  },
+  {
+    "id": "space-invaders",
+    "file": "space-invaders.jpg",
+    "title": "Space Invader Cabinet.jpg",
+    "author": "Scalleja",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Space_Invader_Cabinet.jpg"
   }
 ]

@@ -64,25 +64,6 @@ window.PORTFOLIO = {
       }
     },
     {
-      "id": "ndrangheta",
-      "year": 3,
-      "titolo": "'Ndrangheta",
-      "discipline": [
-        "Storia"
-      ],
-      "tipo": "Tema",
-      "sommario": "Come è nata la 'Ndrangheta in Calabria, come è organizzata e come è arrivata a espandersi nel mondo.",
-      "corpo": [
-        "Ho approfondito la storia della 'Ndrangheta, dalle origini nella Calabria dell'Ottocento fino alla sua espansione economica internazionale, basata sui legami di sangue e sul controllo del territorio.",
-        "Un modo per capire perché le mafie non sono solo un problema criminale, ma una minaccia per la società e la democrazia."
-      ],
-      "puntiChiave": [
-        "Origini in Calabria e struttura familiare",
-        "Espansione economica e internazionale",
-        "Le mafie come minaccia per la democrazia"
-      ]
-    },
-    {
       "id": "mattanza",
       "year": 3,
       "titolo": "La Mattanza",
@@ -131,26 +112,6 @@ window.PORTFOLIO = {
         ],
         "nota": ""
       }
-    },
-    {
-      "id": "presbiterianesimo",
-      "year": 4,
-      "titolo": "Presbiterianesimo",
-      "discipline": [
-        "Italiano",
-        "Storia"
-      ],
-      "tipo": "Tema",
-      "sommario": "Il Presbiterianesimo: le origini nella Riforma protestante e la sua impronta religiosa e culturale.",
-      "corpo": [
-        "Ho approfondito il Presbiterianesimo, una corrente del Cristianesimo nata dalla Riforma protestante del Cinquecento e legata al pensiero di Calvino, studiandone i principi e l'organizzazione della comunità.",
-        "Da qui il collegamento con un tema di cittadinanza: la libertà religiosa."
-      ],
-      "puntiChiave": [
-        "La Riforma protestante e Calvino",
-        "I principi del Presbiterianesimo",
-        "Il tema della libertà religiosa"
-      ]
     },
     {
       "id": "lager",
@@ -360,6 +321,57 @@ window.PORTFOLIO = {
         "Password robuste e autenticazione a due fattori",
         "Il pensiero critico come prima difesa"
       ]
+    },
+    {
+      "id": "pellerossa",
+      "year": 4,
+      "titolo": "I Pellerossa",
+      "discipline": [
+        "Italiano",
+        "Storia"
+      ],
+      "tipo": "Tema",
+      "sommario": "Un approfondimento sui nativi americani: origini, tradizioni e cultura, e il loro posto nella storia del continente americano.",
+      "corpo": [
+        "Ho approfondito la storia e la cultura dei nativi americani, partendo dalle loro origini e dal modo in cui erano organizzate le comunità prima dell'arrivo degli europei.",
+        "Il lavoro guarda poi al loro rapporto con i colonizzatori e a cosa resta della loro eredità: un tema che parla di rispetto delle minoranze e delle diversità."
+      ],
+      "puntiChiave": [
+        "Origini e storia dei nativi americani",
+        "Tradizioni, cultura e organizzazione sociale",
+        "Il rispetto delle minoranze e delle diversità"
+      ]
+    },
+    {
+      "id": "space-invaders",
+      "year": 4,
+      "titolo": "Space Invaders",
+      "discipline": [
+        "Informatica"
+      ],
+      "tipo": "Progetto",
+      "sommario": "Un clone del classico arcade Space Invaders sviluppato in Python con Pygame: nemici, livelli, punteggio e vite.",
+      "corpo": [
+        "Ho ricreato in Python, con la libreria Pygame, il classico gioco arcade Space Invaders: si controlla una navicella e si devono abbattere le ondate di alieni che scendono.",
+        "Il progetto mi ha fatto lavorare sul game loop, sulla gestione degli eventi e delle collisioni e su un sistema di punteggio, vite e livelli sempre più difficili."
+      ],
+      "puntiChiave": [
+        "Game loop e gestione eventi con Pygame",
+        "Rilevamento delle collisioni e movimento dei nemici",
+        "Sistema di punteggio, vite e livelli"
+      ],
+      "techDetail": {
+        "stack": [
+          "Python",
+          "Pygame"
+        ],
+        "funzionalita": [
+          "Movimento della navicella e sparo",
+          "Ondate di nemici e collisioni",
+          "Punteggio, vite e livelli"
+        ],
+        "nota": ""
+      }
     }
   ]
 };
