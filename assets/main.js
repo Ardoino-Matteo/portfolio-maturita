@@ -52,10 +52,16 @@
     const materia = t.discipline.join(' · ');
     return `
       <article class="card reveal" data-id="${t.id}" data-h>
-        <div class="card__meta"><span>${y.short}</span><span class="sep">/</span><span>${esc(materia)}</span><span class="sep">/</span><span>${esc(t.tipo)}</span></div>
-        <h4>${esc(t.titolo)}</h4>
-        <p class="card__summary">${esc(t.sommario)}</p>
-        <span class="card__open">Leggi →</span>
+        <div class="card__img">
+          <img src="assets/img/${t.id}.jpg" alt="${esc(t.titolo)}" loading="lazy" />
+          <span class="card__badge">${esc(materia)}</span>
+        </div>
+        <div class="card__body">
+          <div class="card__meta"><span>${y.short}</span><span class="sep">·</span><span>${esc(t.tipo)}</span></div>
+          <h4>${esc(t.titolo)}</h4>
+          <p class="card__summary">${esc(t.sommario)}</p>
+          <span class="card__open">Apri progetto →</span>
+        </div>
       </article>`;
   }
 
@@ -137,6 +143,7 @@
     }
     $('#modalInner').innerHTML = `
       <button class="modal__close" id="modalClose" aria-label="Chiudi" data-h>✕</button>
+      <div class="modal__img"><img src="assets/img/${t.id}.jpg" alt="${esc(t.titolo)}" /></div>
       <div class="modal__eyebrow">${y.label} · ${esc(t.tipo)}</div>
       <h3>${esc(t.titolo)}</h3>
       <div class="modal__tags">${tags}</div>

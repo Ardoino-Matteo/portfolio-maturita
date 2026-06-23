@@ -55,3 +55,24 @@ python -m http.server 4321
 ---
 
 © 2026 · Matteo Ardoino
+
+
+## 🖼️ Crediti immagini
+
+Immagini da Wikimedia Commons (licenze libere). Fonti e licenze:
+
+- **codice-fiscale** — Code on computer monitor (Unsplash).jpg · Markus Spiske markusspiske · CC0
+- **ndrangheta** — Calabria, Italy ESA23474313.tiff · European Space Agency · Attribution
+- **quiz-patente** — Direction of parking road sign in Italy.jpg · International Driving Authority · CC BY-SA 4.0
+- **presbiterianesimo** — John Calvin Titian B.jpg · After Cristofano dell'Altissimo · Public domain
+- **lager** — Selection ramp, Auschwitz II (Birkenau), Poland1.jpg · Diego Delso · CC BY-SA 3.0
+- **1522** — BalticServers data center.jpg · BalticServers.com · CC BY-SA 3.0
+- **saviano** — Roberto Saviano, 2024.jpg · Elena Ternovaja · CC BY-SA 3.0
+- **zona-grigia** — Primo Levi.jpg · Unknown (Mondadori Publishers) · Public domain
+- **internet-problems** — Social Media App Icons On The Screen of A Smartphone.jpg · mikemacmarketing · CC BY 2.0
+- **ai-pro-contro** — Human brain blue circuit white background artificial intelligence icon (Topaz Bloom).jpeg · Dall E · Public domain
+- **mattanza** — Ficus tree momument to the murder of a prosecutor.jpg · FrankAdamo · CC BY-SA 4.0
+- **t4-lebensborn** — Denkmal der Grauen Busse (Replika Köln)-1.jpg · Elke Wetzig · CC BY-SA 4.0
+- **68-costituzione** — Costituzione della Repubblica Italiana.jpg · Unknown authorUnknown author · Attribution
+- **prigione-domestica** — Panchina vittime del femminicidio piazza Landini.jpg · SalvatoreFini · CC BY-SA 4.0
+- **online-dangers** — Maryland Air National Guard cyber operators exercise with Romanian counterparts (9421557).jpg · U.S. Air Force 175WMANG by Staff Sgt. Laura Virtue · Public domain
